@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "critlepus",
+  "version": "${version}",
+  "name": "Critical & Lepus Tracker",
+  "description": "Client-side HUD: a 1-10 hit counter for items named Critical and a 15 second timer for items named Lepus. Works on any server.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.critlepus.CritLepusClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
